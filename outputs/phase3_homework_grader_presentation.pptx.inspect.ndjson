@@ -1,0 +1,158 @@
+{"kind":"deck","id":"pr/4sg5ce","name":"Deck"}
+{"kind":"layout","layoutId":"da401d26-78fa-4784-a35e-a1d86944d46c","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"26e8ad25-d560-4383-a427-8551857c646f","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/k7t4ob","slide":1,"title":"LLM-as-a-Judge","textShapes":11}
+{"kind":"textbox","id":"sh/72x4nap4","slide":1,"text":"LLM-as-a-Judge\nHomework Grader","textPreview":"LLM-as-a-Judge | Homework Grader","textChars":30,"textLines":2,"bbox":[42,82,760,180]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":1,"text":"A beginner-friendly Python project that grades short-answer homework, judges the grading quality, compares prompts, and records each run with TruLens.","textPreview":"A beginner-friendly Python project that grades short-answer homework, judges the grading quality, compares prompts, and records each run ...","textChars":150,"textLines":1,"bbox":[42,302,620,116]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":1,"bbox":[800,78,396,500]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":1,"text":"PROJECT OUTPUTS","textPreview":"PROJECT OUTPUTS","textChars":15,"textLines":1,"bbox":[840,118,300,28]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":1,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[840,170,270,72]}
+{"kind":"textbox","id":"sh/0z61032l","slide":1,"text":"dataset cases","textPreview":"dataset cases","textChars":13,"textLines":1,"bbox":[840,246,270,48]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":1,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[840,310,270,72]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":1,"text":"Prompt A/B result rows","textPreview":"Prompt A/B result rows","textChars":22,"textLines":1,"bbox":[840,386,270,48]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":1,"text":"<0.10","textPreview":"<0.10","textChars":5,"textLines":1,"bbox":[840,450,270,72]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":1,"text":"final conclusion rule","textPreview":"final conclusion rule","textChars":21,"textLines":1,"bbox":[840,526,270,48]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":1,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/k7t4ob","slide":1,"text":""}
+{"kind":"slide","id":"sl/41vofk","slide":2,"title":"WHY IT MATTERS","textShapes":11}
+{"kind":"textbox","id":"sh/bat47y1k","slide":2,"text":"WHY IT MATTERS","textPreview":"WHY IT MATTERS","textChars":14,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":2,"text":"The project turns subjective grading into a traceable experiment.","textPreview":"The project turns subjective grading into a traceable experiment.","textChars":65,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/tgfmlkjm","slide":2,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":2,"text":"Short-answer grading can be inconsistent. This project separates the task into two roles: one model grades the answer, and another model checks whether that grading was fair.","textPreview":"Short-answer grading can be inconsistent. This project separates the task into two roles: one model grades the answer, and another model ...","textChars":174,"textLines":1,"bbox":[42,230,540,156]}
+{"kind":"shape","id":"sh/bm58z25k","slide":2,"bbox":[690,222,230,150]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":2,"text":"Student answer","textPreview":"Student answer","textChars":14,"textLines":1,"bbox":[720,272,170,34]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":2,"text":"->","textPreview":"->","textChars":2,"textLines":1,"bbox":[948,276,44,34]}
+{"kind":"shape","id":"sh/m58z25kb","slide":2,"bbox":[1018,222,220,150]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":2,"text":"Rubric-based\nLLM grading","textPreview":"Rubric-based | LLM grading","textChars":24,"textLines":2,"bbox":[1048,258,160,70]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":2,"bbox":[690,426,230,150]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":2,"text":"Judge review","textPreview":"Judge review","textChars":12,"textLines":1,"bbox":[720,476,170,34]}
+{"kind":"textbox","id":"sh/lkjm1cfa","slide":2,"text":"->","textPreview":"->","textChars":2,"textLines":1,"bbox":[948,480,44,34]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":2,"bbox":[1018,426,220,150]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":2,"text":"CSV +\nTruLens trace","textPreview":"CSV + | TruLens trace","textChars":19,"textLines":2,"bbox":[1048,462,160,70]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":2,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/41vofk","slide":2,"text":""}
+{"kind":"slide","id":"sl/mufsgv","slide":3,"title":"IMPLEMENTATION","textShapes":16}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":3,"text":"IMPLEMENTATION","textPreview":"IMPLEMENTATION","textChars":14,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":3,"text":"The codebase stays small enough to explain in class.","textPreview":"The codebase stays small enough to explain in class.","textChars":52,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/0fepkzup","slide":3,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":3,"text":"grader.py","textPreview":"grader.py","textChars":9,"textLines":1,"bbox":[72,225,230,32]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":3,"text":"calls Gemini once to grade a student answer","textPreview":"calls Gemini once to grade a student answer","textChars":43,"textLines":1,"bbox":[328,227,760,32]}
+{"kind":"shape","id":"sh/tovahoza","slide":3,"bbox":[42,269,1110,1]}
+{"kind":"textbox","id":"sh/032lszqt","slide":3,"text":"judge.py","textPreview":"judge.py","textChars":8,"textLines":1,"bbox":[72,287,230,32]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":3,"text":"calls Gemini once to evaluate the grading","textPreview":"calls Gemini once to evaluate the grading","textChars":41,"textLines":1,"bbox":[328,289,760,32]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":3,"bbox":[42,331,1110,1]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":3,"text":"prompts.py","textPreview":"prompts.py","textChars":10,"textLines":1,"bbox":[72,349,230,32]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":3,"text":"stores Prompt A, Prompt B, and JSON instructions","textPreview":"stores Prompt A, Prompt B, and JSON instructions","textChars":48,"textLines":1,"bbox":[328,351,760,32]}
+{"kind":"shape","id":"sh/6tovahoz","slide":3,"bbox":[42,393,1110,1]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":3,"text":"run_evaluation.py","textPreview":"run_evaluation.py","textChars":17,"textLines":1,"bbox":[72,411,230,32]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":3,"text":"runs all cases, writes CSVs, and creates the conclusion","textPreview":"runs all cases, writes CSVs, and creates the conclusion","textChars":55,"textLines":1,"bbox":[328,413,760,32]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":3,"bbox":[42,455,1110,1]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":3,"text":"trulens_tracking.py","textPreview":"trulens_tracking.py","textChars":19,"textLines":1,"bbox":[72,473,230,32]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":3,"text":"records one complete Grader -> Judge run","textPreview":"records one complete Grader -> Judge run","textChars":40,"textLines":1,"bbox":[328,475,760,32]}
+{"kind":"shape","id":"sh/oj2t83it","slide":3,"bbox":[42,517,1110,1]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":3,"text":"app.py","textPreview":"app.py","textChars":6,"textLines":1,"bbox":[72,535,230,32]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":3,"text":"serves the Gradio demo","textPreview":"serves the Gradio demo","textChars":22,"textLines":1,"bbox":[328,537,760,32]}
+{"kind":"shape","id":"sh/obm58z25","slide":3,"bbox":[42,579,1110,1]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":3,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/mufsgv","slide":3,"text":""}
+{"kind":"slide","id":"sl/1r1kpq","slide":4,"title":"EXPERIMENT DESIGN","textShapes":9}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":4,"text":"EXPERIMENT DESIGN","textPreview":"EXPERIMENT DESIGN","textChars":17,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":4,"text":"Prompt A and Prompt B test whether stricter grading instructions help.","textPreview":"Prompt A and Prompt B test whether stricter grading instructions help.","textChars":70,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":4,"bbox":[42,184,120,2]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":4,"bbox":[42,226,560,300]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":4,"text":"Prompt A","textPreview":"Prompt A","textChars":8,"textLines":1,"bbox":[78,260,220,40]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":4,"text":"\"Grade the student answer using the rubric. Give a score and feedback.\"","textPreview":"\"Grade the student answer using the rubric. Give a score and feedback.\"","textChars":71,"textLines":1,"bbox":[78,330,470,96]}
+{"kind":"shape","id":"sh/8bat47y1","slide":4,"bbox":[678,226,560,300]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":4,"text":"Prompt B","textPreview":"Prompt B","textChars":8,"textLines":1,"bbox":[714,260,220,40]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":4,"text":"Strict but constructive. Grade each rubric item separately. Do not give points for ideas not explicitly mentioned.","textPreview":"Strict but constructive. Grade each rubric item separately. Do not give points for ideas not explicitly mentioned.","textChars":114,"textLines":1,"bbox":[714,330,470,128]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":4,"text":"Dataset: 10 overfitting-answer cases, each run with both prompts.","textPreview":"Dataset: 10 overfitting-answer cases, each run with both prompts.","textChars":65,"textLines":1,"bbox":[42,580,850,40]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":4,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/1r1kpq","slide":4,"text":""}
+{"kind":"slide","id":"sl/7tvt7g","slide":5,"title":"OUTPUTS","textShapes":12}
+{"kind":"textbox","id":"sh/72x4nap4","slide":5,"text":"OUTPUTS","textPreview":"OUTPUTS","textChars":7,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":5,"text":"The full experiment produces complete evidence for both prompts.","textPreview":"The full experiment produces complete evidence for both prompts.","textChars":64,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/p8nqxs72","slide":5,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":5,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[70,250,270,72]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":5,"text":"successful Prompt A cases","textPreview":"successful Prompt A cases","textChars":25,"textLines":1,"bbox":[70,326,270,48]}
+{"kind":"textbox","id":"sh/0z61032l","slide":5,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[390,250,270,72]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":5,"text":"successful Prompt B cases","textPreview":"successful Prompt B cases","textChars":25,"textLines":1,"bbox":[390,326,270,48]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":5,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[710,250,270,72]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":5,"text":"detailed CSV rows","textPreview":"detailed CSV rows","textChars":17,"textLines":1,"bbox":[710,326,270,48]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":5,"text":"Generated files","textPreview":"Generated files","textChars":15,"textLines":1,"bbox":[70,470,260,34]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":5,"text":"results/detailed_prompt_results.csv\nresults/prompt_summary.csv\nresults/conclusion.md\nresults/trulens.sqlite","textPreview":"results/detailed_prompt_results.csv | results/prompt_summary.csv | results/conclusion.md | results/trulens.sqlite","textChars":107,"textLines":4,"bbox":[70,520,680,120]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":5,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/7tvt7g","slide":5,"text":""}
+{"kind":"slide","id":"sl/q5j63j","slide":6,"title":"RESULTS","textShapes":6}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":6,"text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":6,"text":"The Judge scores show strong performance for both prompts.","textPreview":"The Judge scores show strong performance for both prompts.","textChars":58,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":6,"bbox":[42,184,120,2]}
+{"kind":"shape","id":"sh/32lszqtc","slide":6,"bbox":[870,242,320,260]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":6,"text":"Key read","textPreview":"Key read","textChars":8,"textLines":1,"bbox":[902,278,220,34]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":6,"text":"Prompt A: 4.88 / 5\nPrompt B: 4.85 / 5\nDifference: 0.03 points","textPreview":"Prompt A: 4.88 / 5 | Prompt B: 4.85 / 5 | Difference: 0.03 points","textChars":61,"textLines":3,"bbox":[902,336,250,110]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":6,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"chart","id":"ch/q5o7qpg3","slide":6,"name":"","chartType":"bar","bbox":[90,230,720,330]}
+{"kind":"notes","id":"nt/q5j63j","slide":6,"text":""}
+{"kind":"slide","id":"sl/jakol2","slide":7,"title":"INTERPRETATION","textShapes":9}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":7,"text":"INTERPRETATION","textPreview":"INTERPRETATION","textChars":14,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":7,"text":"The honest conclusion is not a winner claim.","textPreview":"The honest conclusion is not a winner claim.","textChars":44,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/bm58z25k","slide":7,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":7,"text":"No meaningful difference was found.","textPreview":"No meaningful difference was found.","textChars":35,"textLines":1,"bbox":[72,245,940,58]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":7,"text":"The numerical difference is below the 0.10 threshold, so the project reports that both prompts performed similarly on this small dataset.","textPreview":"The numerical difference is below the 0.10 threshold, so the project reports that both prompts performed similarly on this small dataset.","textChars":137,"textLines":1,"bbox":[72,332,820,110]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":7,"bbox":[72,500,370,80]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":7,"text":"Avoids overclaiming","textPreview":"Avoids overclaiming","textChars":19,"textLines":1,"bbox":[104,526,300,32]}
+{"kind":"shape","id":"sh/4nap4r65","slide":7,"bbox":[486,500,370,80]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":7,"text":"Uses real Judge scores","textPreview":"Uses real Judge scores","textChars":22,"textLines":1,"bbox":[518,526,300,32]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":7,"bbox":[900,500,300,80]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":7,"text":"Keeps result reproducible","textPreview":"Keeps result reproducible","textChars":25,"textLines":1,"bbox":[932,526,240,32]}
+{"kind":"textbox","id":"sh/ra5gbq1o","slide":7,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/2p8nqxs7","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/jakol2","slide":7,"text":""}
+{"kind":"slide","id":"sl/4y5sco","slide":8,"title":"OBSERVABILITY","textShapes":11}
+{"kind":"textbox","id":"sh/donyd0z6","slide":8,"text":"OBSERVABILITY","textPreview":"OBSERVABILITY","textChars":13,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":8,"text":"TruLens makes the evaluation inspectable without changing the scores.","textPreview":"TruLens makes the evaluation inspectable without changing the scores.","textChars":69,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/vixczed8","slide":8,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":8,"text":"TruLens records the pipeline execution. It does not calculate the Judge score or decide the Prompt A/B result.","textPreview":"TruLens records the pipeline execution. It does not calculate the Judge score or decide the Prompt A/B result.","textChars":110,"textLines":1,"bbox":[42,218,520,118]}
+{"kind":"shape","id":"sh/dcbulwva","slide":8,"bbox":[680,225,480,86]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"Input label","textPreview":"Input label","textChars":11,"textLines":1,"bbox":[710,243,150,28]}
+{"kind":"textbox","id":"sh/val87ed8","slide":8,"text":"case_010 | Prompt B","textPreview":"case_010 | Prompt B","textChars":19,"textLines":1,"bbox":[900,243,220,40]}
+{"kind":"shape","id":"sh/knih4byh","slide":8,"bbox":[680,341,480,86]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":8,"text":"Output","textPreview":"Output","textChars":6,"textLines":1,"bbox":[710,359,150,28]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":8,"text":"grader_result + judge_result","textPreview":"grader_result + judge_result","textChars":28,"textLines":1,"bbox":[900,359,220,40]}
+{"kind":"shape","id":"sh/0z61032l","slide":8,"bbox":[680,457,480,86]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":8,"text":"Storage","textPreview":"Storage","textChars":7,"textLines":1,"bbox":[710,475,150,28]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":8,"text":"results/trulens.sqlite","textPreview":"results/trulens.sqlite","textChars":22,"textLines":1,"bbox":[900,475,220,40]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":8,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/4y5sco","slide":8,"text":""}
+{"kind":"slide","id":"sl/ndcssh","slide":9,"title":"DEMO","textShapes":9}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":9,"text":"DEMO","textPreview":"DEMO","textChars":4,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":9,"text":"The Gradio demo turns the pipeline into a simple interface.","textPreview":"The Gradio demo turns the pipeline into a simple interface.","textChars":59,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/t83itgfm","slide":9,"bbox":[42,184,120,2]}
+{"kind":"shape","id":"sh/m58z25kb","slide":9,"bbox":[66,228,350,96]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":9,"text":"1. Enter homework context","textPreview":"1. Enter homework context","textChars":25,"textLines":1,"bbox":[96,260,290,34]}
+{"kind":"shape","id":"sh/4byhgn29","slide":9,"bbox":[466,228,350,96]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":9,"text":"2. Choose Prompt A or B","textPreview":"2. Choose Prompt A or B","textChars":23,"textLines":1,"bbox":[496,260,290,34]}
+{"kind":"shape","id":"sh/m1cfa9w3","slide":9,"bbox":[866,228,350,96]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":9,"text":"3. Review two JSON outputs","textPreview":"3. Review two JSON outputs","textChars":26,"textLines":1,"bbox":[896,260,290,34]}
+{"kind":"textbox","id":"sh/val87ed8","slide":9,"text":"The UI is intentionally plain: it exposes the same Grader and Judge functions used by the batch experiment.","textPreview":"The UI is intentionally plain: it exposes the same Grader and Judge functions used by the batch experiment.","textChars":107,"textLines":1,"bbox":[94,410,900,82]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":9,"text":"Run locally: python app.py","textPreview":"Run locally: python app.py","textChars":26,"textLines":1,"bbox":[94,548,470,34]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":9,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/ndcssh","slide":9,"text":""}
+{"kind":"slide","id":"sl/8lnms1","slide":10,"title":"WRAP-UP","textShapes":8}
+{"kind":"textbox","id":"sh/tovahoza","slide":10,"text":"WRAP-UP","textPreview":"WRAP-UP","textChars":7,"textLines":1,"bbox":[42,40,500,28]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":10,"text":"The project is ready to present, review, and extend.","textPreview":"The project is ready to present, review, and extend.","textChars":52,"textLines":1,"bbox":[42,86,900,92]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":10,"bbox":[42,184,120,2]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":10,"text":"What this demonstrates","textPreview":"What this demonstrates","textChars":22,"textLines":1,"bbox":[70,230,420,34]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":10,"text":"Structured JSON output\nLLM-as-a-Judge evaluation\nPrompt comparison with real scores\nTraceable runs with TruLens\nA small Gradio demo for manual testing","textPreview":"Structured JSON output | LLM-as-a-Judge evaluation | Prompt comparison with real scores | Traceable runs with TruLens | A small Gradio de...","textChars":150,"textLines":5,"bbox":[70,292,520,210]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":10,"text":"Good next steps","textPreview":"Good next steps","textChars":15,"textLines":1,"bbox":[720,230,420,34]}
+{"kind":"textbox","id":"sh/bulwval8","slide":10,"text":"Expand the dataset\nTry more question types\nAdd human grading as a baseline\nCompare more prompt variants\nDocument expected API cost","textPreview":"Expand the dataset | Try more question types | Add human grading as a baseline | Compare more prompt variants | Document expected API cost","textChars":130,"textLines":5,"bbox":[720,292,460,210]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":10,"text":"Phase 3 Homework Grader","textPreview":"Phase 3 Homework Grader","textChars":23,"textLines":1,"bbox":[42,668,360,24]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1184,668,54,24]}
+{"kind":"notes","id":"nt/8lnms1","slide":10,"text":""}

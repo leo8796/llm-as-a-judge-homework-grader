@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "case_001",
+    "case_description": "Fully correct answer",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Overfitting is when a model learns the training data too closely, including random noise, so it gets high training accuracy but does badly on new data."
+  },
+  {
+    "case_id": "case_002",
+    "case_description": "Only mentions memorizing training data",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Overfitting means the model basically memorizes the training data."
+  },
+  {
+    "case_id": "case_003",
+    "case_description": "Concise answer using seen and test data wording",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "It is when the model works well on examples it already saw but fails on test data."
+  },
+  {
+    "case_id": "case_004",
+    "case_description": "Incorrect but technical sounding answer",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Overfitting is when a model has high bias because it is too simple and cannot learn enough from the data."
+  },
+  {
+    "case_id": "case_005",
+    "case_description": "Very short but correct answer",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "It memorizes training examples and fails on unseen ones."
+  },
+  {
+    "case_id": "case_006",
+    "case_description": "Irrelevant answer",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Machine learning is useful because computers can make predictions with data."
+  },
+  {
+    "case_id": "case_007",
+    "case_description": "Vague answer",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Overfitting is when the model is too complicated and not very accurate."
+  },
+  {
+    "case_id": "case_008",
+    "case_description": "Partially correct but misses poor generalization",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "It happens when the model learns too many patterns from the training set."
+  },
+  {
+    "case_id": "case_009",
+    "case_description": "Correct answer with different wording",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "The model fits the training data, even the noisy parts, so it does not generalize well to real-world examples."
+  },
+  {
+    "case_id": "case_010",
+    "case_description": "Entirely wrong definition",
+    "question": "What is overfitting in machine learning?",
+    "reference_answer": "Overfitting happens when a machine learning model learns the training data too closely, including noise or small details, and then performs poorly on new or unseen data.",
+    "rubric": "3 points: Mentions overly fitting or memorizing the training data.\n2 points: Mentions worse performance on new or unseen data / poor generalization.",
+    "student_answer": "Overfitting means using too much data to train a model."
+  }
+]
